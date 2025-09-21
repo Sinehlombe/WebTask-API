@@ -1,0 +1,6 @@
+@WebTask_API_HostAddress = http://localhost:5035
+
+GET {{WebTask_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
